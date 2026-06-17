@@ -1,0 +1,196 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conociéndote Mejor ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#f7f3ef,#ebe3da);
+    min-height:100vh;
+    padding:40px;
+    text-align:center;
+    color:#3d2b2b;
+}
+
+h1{
+    color:#6d1f3f;
+    margin-bottom:10px;
+    font-size:45px;
+}
+
+.subtitulo{
+    margin-bottom:35px;
+    color:#6b5b5b;
+    font-size:18px;
+}
+
+.boton{
+    display:inline-block;
+    background:#6d1f3f;
+    color:white;
+    padding:18px 30px;
+    margin:10px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:18px;
+}
+
+.boton:hover{
+    background:#8a2950;
+    transform:translateY(-3px);
+}
+
+.contenido{
+    display:none;
+    max-width:800px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:left;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    border-top:5px solid #c6a76a;
+}
+
+h2{
+    color:#6d1f3f;
+    margin-bottom:20px;
+}
+
+.pregunta{
+    margin-top:20px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+textarea{
+    width:100%;
+    min-height:80px;
+    padding:12px;
+    border:1px solid #d8c8b5;
+    border-radius:10px;
+    resize:vertical;
+    font-size:15px;
+}
+
+.guardar{
+    margin-top:25px;
+    background:#c6a76a;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.guardar:hover{
+    background:#b39255;
+}
+
+.mensaje{
+    display:none;
+    margin-top:20px;
+    color:#6d1f3f;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Conociéndote Mejor ❤️</h1>
+
+<p class="subtitulo">
+Porque cada respuesta tuya vale la pena conocerla.
+</p>
+
+<div class="boton" onclick="mostrar('gustos')">✨ Lo que te gusta</div>
+<div class="boton" onclick="mostrar('molestias')">🌙 Lo que te incomoda</div>
+<div class="boton" onclick="mostrar('nosotros')">❤️ Sobre nosotros</div>
+
+<div id="gustos" class="contenido">
+<h2>✨ Lo que te gusta</h2>
+
+<div class="pregunta">¿Cuál es tu comida favorita?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué te hace feliz?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Cuál es tu lugar favorito?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué sueño te gustaría cumplir?</div>
+<textarea></textarea>
+
+<button class="guardar" onclick="guardar()">Guardar respuestas 💌</button>
+</div>
+
+<div id="molestias" class="contenido">
+<h2>🌙 Lo que te incomoda</h2>
+
+<div class="pregunta">¿Qué actitudes te molestan?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué te hace perder la paciencia?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué cosas prefieres evitar?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué hábito no te gusta?</div>
+<textarea></textarea>
+
+<button class="guardar" onclick="guardar()">Guardar respuestas 💌</button>
+</div>
+
+<div id="nosotros" class="contenido">
+<h2>❤️ Sobre nosotros</h2>
+
+<div class="pregunta">¿Qué fue lo primero que pensaste de mí?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Cuál ha sido tu momento favorito conmigo?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué es lo que más valoras de mí?</div>
+<textarea></textarea>
+
+<div class="pregunta">¿Qué te gustaría que viviéramos juntos algún día?</div>
+<textarea></textarea>
+
+<button class="guardar" onclick="guardar()">Guardar respuestas 💌</button>
+</div>
+
+<div id="mensaje" class="mensaje">
+❤️ Tus respuestas han sido guardadas (solo visualmente).
+</div>
+
+<script>
+function mostrar(id){
+    document.getElementById("gustos").style.display="none";
+    document.getElementById("molestias").style.display="none";
+    document.getElementById("nosotros").style.display="none";
+
+    document.getElementById(id).style.display="block";
+}
+
+function guardar(){
+    document.getElementById("mensaje").style.display="block";
+}
+</script>
+
+</body>
+</html>
+```
